@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.Astrolions93/playmurra",
+  "title": "Playmurra",
+  "description": "Publish your browser game (HTML5, Unity, Godot…) on Playmurra: free to play, creators earn 75%.",
+  "version": "1.0.0",
+  "websiteUrl": "https://somurra.com/juegos",
+  "repository": {
+    "url": "https://github.com/Astrolions93/playmurra-plantilla",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://somurra.com/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer smr_… key created at https://somurra.com/juegos/con-tu-ia",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
